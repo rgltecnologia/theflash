@@ -1,0 +1,6 @@
+{
+  "name": "ChamaFonte Delivery",
+  "description": "Delivery rápido de gás GLP e água mineral com acompanhamento em tempo real e build Android APK pronto para GitHub Actions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
